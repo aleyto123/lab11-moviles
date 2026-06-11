@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "412922321068",
+    "project_id": "authfirebasebellido",
+    "storage_bucket": "authfirebasebellido.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:412922321068:android:e8d71a3589f1ee806da709",
+        "android_client_info": {
+          "package_name": "com.tecsup.authfirebaseapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOvAAxV0iAp2gVBnTOprkdfyyoNIf6T44"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
